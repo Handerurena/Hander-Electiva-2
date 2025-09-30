@@ -1,0 +1,4 @@
+Este es un archivo de prueba para la práctica 1.
+
+
+Agregado archivo hola.txt
